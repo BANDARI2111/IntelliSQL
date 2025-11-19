@@ -109,7 +109,7 @@ streamlit run app.py
 
 ## Credits
 
-Built with ❤️ by [Rohith](https://www.instagram.com/rohith_kumar.6/)  
+Built with ❤️ by [Rohith]
 Powered by Streamlit, Gemini LLM, and SQLite.
 
 ---
